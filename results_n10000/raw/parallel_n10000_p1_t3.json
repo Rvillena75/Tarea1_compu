@@ -1,0 +1,110 @@
+{
+  "elapsed_seconds": 1.1307638700000098,
+  "internal_threads": 3,
+  "mode": "parallel",
+  "multiprocessing_start_method": "fork",
+  "n_samples": 10000,
+  "n_workers": 1,
+  "results": [
+    {
+      "inertia": 640217.0617308023,
+      "k": 1
+    },
+    {
+      "inertia": 321322.347665945,
+      "k": 2
+    },
+    {
+      "inertia": 213504.7777463855,
+      "k": 3
+    },
+    {
+      "inertia": 129548.42413695312,
+      "k": 4
+    },
+    {
+      "inertia": 100907.47501269777,
+      "k": 5
+    },
+    {
+      "inertia": 76799.32385011774,
+      "k": 6
+    },
+    {
+      "inertia": 62988.49995080067,
+      "k": 7
+    },
+    {
+      "inertia": 52647.80423348398,
+      "k": 8
+    },
+    {
+      "inertia": 46928.21326322178,
+      "k": 9
+    },
+    {
+      "inertia": 43128.169399163104,
+      "k": 10
+    },
+    {
+      "inertia": 40247.31351918813,
+      "k": 11
+    },
+    {
+      "inertia": 37463.14358800101,
+      "k": 12
+    },
+    {
+      "inertia": 35373.969810213755,
+      "k": 13
+    },
+    {
+      "inertia": 32606.38952150327,
+      "k": 14
+    },
+    {
+      "inertia": 30908.42967177913,
+      "k": 15
+    },
+    {
+      "inertia": 29356.082028618886,
+      "k": 16
+    }
+  ],
+  "system": {
+    "clock_mhz": null,
+    "logical_cores": 12,
+    "model_name": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
+    "physical_cores": 6
+  },
+  "threadpool_info": [
+    {
+      "architecture": "Haswell",
+      "filepath": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+      "internal_api": "openblas",
+      "num_threads": 12,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.31.188.0"
+    },
+    {
+      "architecture": "Haswell",
+      "filepath": "/usr/local/lib/python3.12/dist-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "internal_api": "openblas",
+      "num_threads": 12,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.30"
+    },
+    {
+      "filepath": "/usr/local/lib/python3.12/dist-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+      "internal_api": "openmp",
+      "num_threads": 12,
+      "prefix": "libgomp",
+      "user_api": "openmp",
+      "version": null
+    }
+  ]
+}

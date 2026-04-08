@@ -1,0 +1,2 @@
+n_samples,mode,n_workers,internal_threads,elapsed_seconds
+10000,serial,1,,1.3500572400000692

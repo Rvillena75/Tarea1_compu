@@ -1,0 +1,1 @@
+python3 src/run_experiments.py --n-values 10000 100000 500000 --max-workers 8 --max-logical-cores 12 --output-dir Tarea1_compu/results_full --quiet
