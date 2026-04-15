@@ -1,0 +1,45 @@
+{
+  "core_summary": {
+    "clock_mhz": null,
+    "logical_cores": 10,
+    "model_name": null,
+    "physical_cores": null
+  },
+  "generated_from": "C:\\Users\\sofyd\\Tarea1_compu\\src\\run_experiments.py",
+  "lscpu": {},
+  "max_logical_cores": 12,
+  "max_workers": 8,
+  "n_values": [
+    10000
+  ],
+  "threadpool_info": [
+    {
+      "architecture": "Haswell",
+      "filepath": "C:\\Users\\sofyd\\AppData\\Local\\Programs\\Python\\Python38\\Lib\\site-packages\\numpy\\.libs\\libopenblas64__v0.3.21-gcc_10_3_0.dll",
+      "internal_api": "openblas",
+      "num_threads": 10,
+      "prefix": "libopenblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.21"
+    },
+    {
+      "filepath": "C:\\Users\\sofyd\\AppData\\Local\\Programs\\Python\\Python38\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "internal_api": "openmp",
+      "num_threads": 10,
+      "prefix": "vcomp",
+      "user_api": "openmp",
+      "version": null
+    },
+    {
+      "architecture": "Prescott",
+      "filepath": "C:\\Users\\sofyd\\AppData\\Local\\Programs\\Python\\Python38\\Lib\\site-packages\\scipy.libs\\libopenblas-802f9ed1179cb9c9b03d67ff79f48187.dll",
+      "internal_api": "openblas",
+      "num_threads": 10,
+      "prefix": "libopenblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.18"
+    }
+  ]
+}

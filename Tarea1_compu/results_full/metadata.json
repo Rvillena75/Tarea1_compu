@@ -1,50 +1,12 @@
 {
   "core_summary": {
-    "clock_mhz": "2600",
-    "logical_cores": 12,
-    "model_name": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
-    "physical_cores": 6
+    "clock_mhz": null,
+    "logical_cores": 10,
+    "model_name": null,
+    "physical_cores": null
   },
-  "generated_from": "/home/villegol/Computacion de alto rendimiento/Tarea1_compu/src/run_experiments.py",
-  "lscpu": {
-    "Address sizes": "39 bits physical, 48 bits virtual",
-    "Architecture": "x86_64",
-    "BogoMIPS": "5184.02",
-    "Byte Order": "Little Endian",
-    "CPU family": "6",
-    "CPU op-mode(s)": "32-bit, 64-bit",
-    "CPU(s)": "12",
-    "Core(s) per socket": "6",
-    "Flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon rep_good nopl xtopology cpuid pni pclmulqdq vmx ssse3 fma cx16 pdcm pcid sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch invpcid_single pti ssbd ibrs ibpb stibp tpr_shadow vnmi ept vpid ept_ad fsgsbase bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt xsaveopt xsavec xgetbv1 xsaves md_clear flush_l1d arch_capabilities",
-    "Hypervisor vendor": "Microsoft",
-    "L1d cache": "192 KiB (6 instances)",
-    "L1i cache": "192 KiB (6 instances)",
-    "L2 cache": "1.5 MiB (6 instances)",
-    "L3 cache": "12 MiB (1 instance)",
-    "Model": "158",
-    "Model name": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
-    "On-line CPU(s) list": "0-11",
-    "Socket(s)": "1",
-    "Stepping": "10",
-    "Thread(s) per core": "2",
-    "Vendor ID": "GenuineIntel",
-    "Virtualization": "VT-x",
-    "Virtualization type": "full",
-    "Vulnerability Gather data sampling": "Unknown: Dependent on hypervisor status",
-    "Vulnerability Itlb multihit": "KVM: Mitigation: VMX disabled",
-    "Vulnerability L1tf": "Mitigation; PTE Inversion; VMX conditional cache flushes, SMT vulnerable",
-    "Vulnerability Mds": "Mitigation; Clear CPU buffers; SMT Host state unknown",
-    "Vulnerability Meltdown": "Mitigation; PTI",
-    "Vulnerability Mmio stale data": "Mitigation; Clear CPU buffers; SMT Host state unknown",
-    "Vulnerability Reg file data sampling": "Not affected",
-    "Vulnerability Retbleed": "Mitigation; IBRS",
-    "Vulnerability Spec rstack overflow": "Not affected",
-    "Vulnerability Spec store bypass": "Mitigation; Speculative Store Bypass disabled via prctl and seccomp",
-    "Vulnerability Spectre v1": "Mitigation; usercopy/swapgs barriers and __user pointer sanitization",
-    "Vulnerability Spectre v2": "Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI SW loop, KVM SW loop",
-    "Vulnerability Srbds": "Unknown: Dependent on hypervisor status",
-    "Vulnerability Tsx async abort": "Not affected"
-  },
+  "generated_from": "C:\\Users\\sofyd\\Tarea1_compu\\src\\run_experiments.py",
+  "lscpu": {},
   "max_logical_cores": 12,
   "max_workers": 8,
   "n_values": [
@@ -55,31 +17,31 @@
   "threadpool_info": [
     {
       "architecture": "Haswell",
-      "filepath": "/usr/local/lib/python3.12/dist-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+      "filepath": "C:\\Users\\sofyd\\AppData\\Local\\Programs\\Python\\Python38\\Lib\\site-packages\\numpy\\.libs\\libopenblas64__v0.3.21-gcc_10_3_0.dll",
       "internal_api": "openblas",
-      "num_threads": 12,
-      "prefix": "libscipy_openblas",
+      "num_threads": 10,
+      "prefix": "libopenblas",
       "threading_layer": "pthreads",
       "user_api": "blas",
-      "version": "0.3.31.188.0"
+      "version": "0.3.21"
     },
     {
-      "architecture": "Haswell",
-      "filepath": "/usr/local/lib/python3.12/dist-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
-      "internal_api": "openblas",
-      "num_threads": 12,
-      "prefix": "libscipy_openblas",
-      "threading_layer": "pthreads",
-      "user_api": "blas",
-      "version": "0.3.30"
-    },
-    {
-      "filepath": "/usr/local/lib/python3.12/dist-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+      "filepath": "C:\\Users\\sofyd\\AppData\\Local\\Programs\\Python\\Python38\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
       "internal_api": "openmp",
-      "num_threads": 12,
-      "prefix": "libgomp",
+      "num_threads": 10,
+      "prefix": "vcomp",
       "user_api": "openmp",
       "version": null
+    },
+    {
+      "architecture": "Prescott",
+      "filepath": "C:\\Users\\sofyd\\AppData\\Local\\Programs\\Python\\Python38\\Lib\\site-packages\\scipy.libs\\libopenblas-802f9ed1179cb9c9b03d67ff79f48187.dll",
+      "internal_api": "openblas",
+      "num_threads": 10,
+      "prefix": "libopenblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.18"
     }
   ]
 }

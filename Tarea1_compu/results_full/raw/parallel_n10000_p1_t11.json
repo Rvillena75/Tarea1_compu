@@ -1,0 +1,110 @@
+{
+  "elapsed_seconds": 2.9971565,
+  "internal_threads": 11,
+  "mode": "parallel",
+  "multiprocessing_start_method": "spawn",
+  "n_samples": 10000,
+  "n_workers": 1,
+  "results": [
+    {
+      "inertia": 640217.0617308018,
+      "k": 1
+    },
+    {
+      "inertia": 321322.34766594454,
+      "k": 2
+    },
+    {
+      "inertia": 213504.77774638546,
+      "k": 3
+    },
+    {
+      "inertia": 129548.42413695299,
+      "k": 4
+    },
+    {
+      "inertia": 100907.47501269773,
+      "k": 5
+    },
+    {
+      "inertia": 76799.32385011778,
+      "k": 6
+    },
+    {
+      "inertia": 62988.49995080067,
+      "k": 7
+    },
+    {
+      "inertia": 52647.804233484,
+      "k": 8
+    },
+    {
+      "inertia": 46928.213263221725,
+      "k": 9
+    },
+    {
+      "inertia": 43128.16939916309,
+      "k": 10
+    },
+    {
+      "inertia": 40247.313519188116,
+      "k": 11
+    },
+    {
+      "inertia": 37463.14358800098,
+      "k": 12
+    },
+    {
+      "inertia": 35373.96981021374,
+      "k": 13
+    },
+    {
+      "inertia": 32606.389521503257,
+      "k": 14
+    },
+    {
+      "inertia": 30908.429671779148,
+      "k": 15
+    },
+    {
+      "inertia": 29356.082028618916,
+      "k": 16
+    }
+  ],
+  "system": {
+    "clock_mhz": null,
+    "logical_cores": 10,
+    "model_name": null,
+    "physical_cores": null
+  },
+  "threadpool_info": [
+    {
+      "architecture": "Haswell",
+      "filepath": "C:\\Users\\sofyd\\AppData\\Local\\Programs\\Python\\Python38\\Lib\\site-packages\\numpy\\.libs\\libopenblas64__v0.3.21-gcc_10_3_0.dll",
+      "internal_api": "openblas",
+      "num_threads": 10,
+      "prefix": "libopenblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.21"
+    },
+    {
+      "filepath": "C:\\Users\\sofyd\\AppData\\Local\\Programs\\Python\\Python38\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+      "internal_api": "openmp",
+      "num_threads": 10,
+      "prefix": "vcomp",
+      "user_api": "openmp",
+      "version": null
+    },
+    {
+      "architecture": "Prescott",
+      "filepath": "C:\\Users\\sofyd\\AppData\\Local\\Programs\\Python\\Python38\\Lib\\site-packages\\scipy.libs\\libopenblas-802f9ed1179cb9c9b03d67ff79f48187.dll",
+      "internal_api": "openblas",
+      "num_threads": 10,
+      "prefix": "libopenblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.18"
+    }
+  ]
+}
